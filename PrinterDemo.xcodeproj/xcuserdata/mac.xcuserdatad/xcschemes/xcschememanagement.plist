@@ -6,8 +6,58 @@
 	<dict>
 		<key>PrinterDemo.xcscheme_^#shared#^_</key>
 		<dict>
+			<key>isShown</key>
+			<true/>
 			<key>orderHint</key>
 			<integer>0</integer>
+		</dict>
+	</dict>
+	<key>SuppressBuildableAutocreation</key>
+	<dict>
+		<key>043910DA2D7159910085BF4A</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>043910EA2D7159940085BF4A</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>043910F42D7159940085BF4A</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>04EE55032DFD1C21000F7FAC</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>04EE55122DFD1C24000F7FAC</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>04EE551C2DFD1C25000F7FAC</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>04EE55312DFD2647000F7FAC</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>04EE55402DFD264B000F7FAC</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>04EE554A2DFD264B000F7FAC</key>
+		<dict>
+			<key>primary</key>
+			<true/>
 		</dict>
 	</dict>
 </dict>

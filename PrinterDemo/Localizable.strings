@@ -1,0 +1,104 @@
+/* 通用 */
+"确定" = "OK";
+"关闭" = "Close";
+"设置" = "Settings";
+"状态" = "Status";
+
+/* 连接状态 */
+"未连接" = "Not Connected";
+"正在连接..." = "Connecting...";
+"已连接" = "Connected";
+"连接失败" = "Connection Failed";
+"等待连接..." = "Waiting...";
+"准备连接..." = "Preparing...";
+"连接已取消" = "Connection Cancelled";
+"连接超时" = "Connection Timeout";
+
+/* 错误提示 */
+"IP地址格式不正确" = "Invalid IP Address Format";
+"端口号必须在1-65535之间" = "Port must be between 1-65535";
+"无效的端口号" = "Invalid Port";
+"打印机未连接，请先连接打印机" = "Printer not connected, please connect first";
+"连接超时，请检查打印机是否开启或网络是否正常" = "Connection timeout, please check if printer is on or network is available";
+
+/* 主界面 */
+"打印机设置工具" = "Printer Settings Tool";
+"连接方式" = "Connection Type";
+"蓝牙" = "Bluetooth";
+"网络" = "Network";
+"IP地址" = "IP Address";
+"端口" = "Port";
+"连接网络打印机" = "Connect Network Printer";
+"已连接设备" = "Connected Device";
+"未知设备" = "Unknown Device";
+"断开" = "Disconnect";
+"网络打印机" = "Network Printer";
+"设备列表" = "Device List";
+"搜索中..." = "Searching...";
+"功能" = "Functions";
+"通信测试" = "Communication Test";
+"参数设置" = "Parameter Settings";
+
+/* 设置界面 */
+"打印机参数设置" = "Printer Parameters";
+"基本参数设置" = "Basic Settings";
+"网络设置" = "Network Settings";
+"蓝牙设置" = "Bluetooth Settings";
+"WIFI设置" = "WiFi Settings";
+"MQTT设置" = "MQTT Settings";
+
+/* 网络设置 */
+"网络名称" = "Network Name";
+"使用静态IP" = "Use Static IP";
+"子网掩码" = "Subnet Mask";
+"网关" = "Gateway";
+"DNS1" = "DNS1";
+"DNS2" = "DNS2";
+"设置网口静态IP" = "Set Static IP";
+"设置网口动态IP" = "Set Dynamic IP";
+"设置WIFI静态IP" = "Set WiFi Static IP";
+"设置WIFI动态IP" = "Set WiFi Dynamic IP";
+"设置网络名称" = "Set Network Name";
+"默认名称：HSPOS" = "Default Name: HSPOS";
+"网络设置已更新，请重启打印机使设置生效" = "Network settings updated, please restart the printer";
+
+/* 蓝牙设置 */
+"蓝牙名称" = "Bluetooth Name";
+"PIN码" = "PIN Code";
+"蓝牙设置已更新，请重启打印机使设置生效" = "Bluetooth settings updated, please restart the printer";
+
+/* WIFI设置 */
+"WIFI名称" = "WiFi Name";
+"WIFI密码" = "WiFi Password";
+"注意：不支持5G WIFI" = "Note: 5G WiFi not supported";
+"WIFI设置已更新，请重启打印机使设置生效" = "WiFi settings updated, please restart the printer";
+
+/* MQTT设置 */
+"服务器地址" = "Server Address";
+"主题" = "Topic";
+
+/* 基本参数设置 */
+"波特率" = "Baud Rate";
+"切刀启用" = "Enable Cutter";
+"蜂鸣器启用" = "Enable Beeper";
+"打印浓度" = "Print Density";
+"轻" = "Light";
+"适中" = "Medium";
+"浓" = "Dark";
+"语言设置" = "Language Settings";
+"简体中文" = "Simplified Chinese";
+"繁体中文" = "Traditional Chinese";
+"日文" = "Japanese";
+"韩文" = "Korean";
+
+/* 基本参数设置 - 字体 */
+"字体设置" = "Font Settings";
+"12x24" = "12x24";
+"9x17" = "9x17";
+
+/* 基本参数设置 - 编码页 */
+"CP437 [美国，欧洲标准]" = "CP437 [USA, Standard Europe]";
+"KataKana [片假名]" = "KataKana";
+"CP850 [多语言]" = "CP850 [Multilingual]";
+"CP860 [葡萄牙]" = "CP860 [Portuguese]";
+"CP863 [加拿大-法语]" = "CP863 [Canadian-French]"; 
